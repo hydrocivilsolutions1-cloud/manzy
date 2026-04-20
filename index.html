@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Emmanuel Victor Mulowa – Speaker Campaign</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span><i class="fas fa-seedling"></i></span>
+        E. V. Mulowa
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#manifesto">Manifesto</a></li>
+        <li><a href="#why">Why Me</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero" onclick="closeMobileMenu()">Home</a>
+      <a href="#manifesto" onclick="closeMobileMenu()">Manifesto</a>
+      <a href="#why" onclick="closeMobileMenu()">Why Me</a>
+      <a href="#gallery" onclick="closeMobileMenu()">Gallery</a>
+      <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge fade-up">
+        <i class="fas fa-leaf"></i>
+        LUANAR Bunda Campus – Student Leadership
+      </div>
+      <h1 class="hero-name fade-up">Emmanuel<br><em>Victor</em> Mulowa</h1>
+      <p class="hero-sub fade-up">Candidate for Speaker</p>
+      <p class="hero-sub-bold fade-up">Bunda Students' Union</p>
+      <div class="hero-role fade-up">
+        <i class="fas fa-certificate"></i>
+        Former Commissioner, Bunda Electoral Commission
+      </div>
+      <div class="hero-buttons fade-up">
+        <a href="#manifesto" class="btn-primary">
+          <i class="fas fa-scroll"></i> View My Manifesto
+        </a>
+        <a href="#contact" class="btn-outline">
+          <i class="fas fa-envelope"></i> Contact Me
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span style="letter-spacing:.1em;">SCROLL</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===================== WHO AM I ===================== -->
+  <section id="who">
+    <div class="container">
+      <div class="who-grid">
+        <!-- Text side -->
+        <div>
+          <span class="section-tag fade-up">Who Am I</span>
+          <h2 class="section-title fade-up">A Leader Rooted in<br>Purpose & Service</h2>
+          <div class="divider fade-up"></div>
+          <p class="section-sub fade-up">Emmanuel is a dedicated student leader focused on fair representation, transparency, and ensuring every student voice is heard. With hands-on experience managing elections and enforcing parliamentary procedures, he brings credibility and integrity to the role of Speaker.</p>
+
+          <div class="who-icon-row">
+            <!-- Card 1 -->
+            <div class="who-card fade-up">
+              <div class="who-card-icon"><i class="fas fa-user-graduate"></i></div>
+              <div class="who-card-text">
+                <strong>Student Leader</strong>
+                <span>Bunda Campus, LUANAR</span>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="who-card fade-up">
+              <div class="who-card-icon"><i class="fas fa-tractor"></i></div>
+              <div class="who-card-text">
+                <strong> Student engineer </strong>
+                <span>Irrigation &amp;  Engineering</span>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="who-card fade-up">
+              <div class="who-card-icon"><i class="fas fa-landmark"></i></div>
+              <div class="who-card-text">
+                <strong>Electoral Commissioner</strong>
+                <span>Former Commissioner, BEC</span>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="who-card fade-up">
+              <div class="who-card-icon"><i class="fas fa-gavel"></i></div>
+              <div class="who-card-text">
+                <strong>Aspiring Speaker</strong>
+                <span>Bunda Students' Union GA</span>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="who-bio fade-up">
+            "I believe in a General Assembly where every student feels represented, debates are orderly, and decisions reflect our collective will. That is the Assembly I will help build as your Speaker."
+          </blockquote>
+        </div>
+
+        <!-- Visual side -->
+        <div class="who-visual fade-up">
+          <div class="who-img-wrap">
+            <img src="1.jpg" alt="Emmanuel Victor Mulowa – student leader" />
+          </div>
+          <div class="who-badge-float">
+            <i class="fas fa-award"></i> Former BEC Commissioner — proven track record
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISION ===================== -->
+  <section id="vision">
+    <div class="container">
+      <div class="vision-header">
+        <span class="section-tag fade-up">My Vision &amp; Focus</span>
+        <h2 class="section-title fade-up">What I Stand For</h2>
+        <div class="divider fade-up"></div>
+        <p class="section-sub fade-up">Three core pillars will guide my tenure as Speaker of the Bunda Students' Union General Assembly.</p>
+      </div>
+
+      <div class="vision-cards">
+        <!-- Card 1 -->
+        <div class="vision-card fade-up">
+          <div class="vision-icon"><i class="fas fa-tree"></i></div>
+          <h3>Fair &amp; Orderly Meetings</h3>
+          <p>Ensuring that every General Assembly session is well-structured, inclusive, and conducted with the highest parliamentary standards so all voices are heard and respected.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="vision-card fade-up">
+          <div class="vision-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>Uphold the Constitution</h3>
+          <p>Defending the Students' Union constitution with unwavering commitment — no exceptions, no favouritism. The rules exist to protect every student equally.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="vision-card fade-up">
+          <div class="vision-icon"><i class="fas fa-users"></i></div>
+          <h3>Stronger Student Voice</h3>
+          <p>Building a culture of unity, respectful debate, and collective decision-making so the General Assembly genuinely represents the interests of all Bunda students.</p>
+        </div>
+      </div>
+
+      <!-- Bullet strip -->
+      <div class="vision-bullets fade-up">
+        <div class="vision-bullet">
+          <i class="fas fa-check-circle"></i>
+          Improve General Assembly structure
+        </div>
+        <div class="vision-bullet">
+          <i class="fas fa-check-circle"></i>
+          voice up transparency for missing grades 
+        </div>
+        <div class="vision-bullet">
+          <i class="fas fa-check-circle"></i>
+          Promote unity and respectful debates
+        </div>
+        <div class="vision-bullet">
+          <i class="fas fa-check-circle"></i>
+          Protect every student's right to speak
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DETAILED MANIFESTO ===================== -->
+  <section id="manifesto">
+    <div class="container">
+      <div class="manifesto-header">
+        <span class="section-tag fade-up">Detailed Manifesto</span>
+        <h2 class="section-title fade-up">The 2026 Strategic Roadmap</h2>
+        <div class="divider fade-up"></div>
+        <p class="section-sub fade-up">A comprehensive plan for the Bunda Students' Union General Assembly.</p>
+      </div>
+
+      <div class="manifesto-content">
+        <div class="manifesto-item fade-up">
+          <h3>I. Constitutional Supremacy</h3>
+          <p>My first priority is to restore the Student Union Constitution as the ultimate authority. For too long, procedures have been applied inconsistently. Under my leadership, every motion, every debate, and every decision will be strictly benchmarked against our governing documents.</p>
+          <div class="policy-box">
+            <strong>The Transparency Initiative:</strong> I will introduce a digital tracking system where all Assembly minutes and voting records are made public to the student body within 48 hours of a session.
+          </div>
+        </div>
+
+        <div class="manifesto-item fade-up">
+          <h3>II. Academic Advocacy & Missing Grades</h3>
+          <p>The issue of missing grades has plagued our campus for years. As Speaker, I will facilitate a dedicated Standing Committee on Academic Welfare that works directly with the University Registrar to resolve these bottlenecks through formal parliamentary inquiry.</p>
+        </div>
+
+        <div class="manifesto-item fade-up">
+          <h3>III. Global Student Leadership Standards</h3>
+          <p>To make our Union world-class, we will adopt international standards for student governance. This includes formalizing Parliamentary Procedure workshops for all new GA members and fostering partnerships with other leading student unions across Africa and beyond.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY ME ===================== -->
+  <section id="why">
+    <div class="container">
+      <div class="why-grid">
+        <!-- Stat box -->
+        <div class="why-visual fade-up">
+          <div class="why-stat-box">
+            <div class="stat-icon-main"><i class="fas fa-gavel"></i></div>
+            <h2 class="stat-title">The Right Choice</h2>
+            <p class="stat-sub">For Speaker of the General Assembly</p>
+            <div class="why-quote">
+              "Leadership is not about power — it is about responsibility. I carry the trust of every student who believes in a fairer, stronger Assembly."
+              <cite>— Emmanuel Victor Mulowa</cite>
+            </div>
+            <div class="stat-highlights">
+              <div class="stat-highlight-item">
+                <i class="fas fa-certificate"></i>
+                <span>Electoral Commission Experience</span>
+              </div>
+              <div class="stat-highlight-item">
+                <i class="fas fa-book-open"></i>
+                <span>Sound Knowledge of Parliamentary Rules</span>
+              </div>
+              <div class="stat-highlight-item">
+                <i class="fas fa-handshake"></i>
+                <span>Committed to Every Student's Wellbeing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div>
+          <span class="section-tag fade-up">Why Choose Me</span>
+          <h2 class="section-title fade-up">Proven, Principled,<br>and Ready to Lead</h2>
+          <div class="divider fade-up"></div>
+
+          <div class="why-cards">
+            <div class="why-card fade-up">
+              <div class="why-icon gold"><i class="fas fa-balance-scale"></i></div>
+              <div>
+                <h4>Fairness in Every Decision</h4>
+                <p>Having served as an Electoral Commissioner, Emmanuel has demonstrated the ability to apply rules impartially and protect the integrity of every democratic process — skills that are essential in the Speaker's chair.</p>
+              </div>
+            </div>
+            <div class="why-card fade-up">
+              <div class="why-icon green"><i class="fas fa-shield-alt"></i></div>
+              <div>
+                <h4>Integrity &amp; Transparency</h4>
+                <p>Emmanuel's record is built on accountability. He enforces rules consistently and never allows personal interest to compromise fair outcomes, ensuring students can always trust their Assembly.</p>
+              </div>
+            </div>
+            <div class="why-card fade-up">
+              <div class="why-icon dark"><i class="fas fa-microphone-alt"></i></div>
+              <div>
+                <h4>Champion of Representation</h4>
+                <p>He believes that the Assembly floor must be a safe space where every student — regardless of background or seniority — can speak freely and be taken seriously. He will ensure that no voice is silenced.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="gallery-header">
+        <span class="section-tag fade-up">Gallery</span>
+        <h2 class="section-title fade-up">Emmanuel in Action</h2>
+        <div class="divider fade-up"></div>
+        <p class="section-sub fade-up">A glimpse into the journey — from the campus fields to the electoral commission and the student community.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Image 1: Bunda campus / agriculture -->
+        <div class="gallery-item fade-up">
+          <img src="1.jpg" alt="Emmanuel on Bunda campus agriculture setting"/>
+          <div class="gallery-caption">
+            <span><i class="fas fa-seedling"></i> Campus Life</span>
+            <p>A student rooted in agriculture</p>
+          </div>
+        </div>
+        <!-- Image 2: Electoral commission -->
+        <div class="gallery-item fade-up">
+          <img src="2.jpg" alt="Emmanuel in Electoral Commission role"/>
+          <div class="gallery-caption">
+            <span><i class="fas fa-vote-yea"></i> Electoral Commission</span>
+            <p>Serving as Electoral Commissioner</p>
+          </div>
+        </div>
+        <!-- Image 3: Speaking to students -->
+        <div class="gallery-item fade-up">
+          <img src="3.jpg" alt="Emmanuel engaging with fellow students"/>
+          <div class="gallery-caption">
+            <span><i class="fas fa-users"></i> Student Engagement</span>
+            <p>Engaging with fellow students</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <!-- Info -->
+        <div>
+          <span class="section-tag fade-up">Get in Touch</span>
+          <h2 class="section-title fade-up">Let's Connect<br>and Build Together</h2>
+          <div class="divider fade-up"></div>
+          <p class="section-sub fade-up">Have a question about Emmanuel's manifesto or want to show your support? Reach out directly — your voice matters to this campaign.</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item fade-up">
+              <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <strong>Email</strong>
+                <a href="mailto:e.mulowa@student.luanar.ac.mw">emmanuelmulowa@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item fade-up">
+              <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-info-text">
+                <strong>Phone / WhatsApp</strong>
+                <a href="tel:+265985307474">+265 985 307 47</a>
+              </div>
+            </div>
+            <div class="contact-info-item fade-up">
+              <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-info-text">
+                <strong>Location</strong>
+                <span>Bunda Campus, LUANAR, Lilongwe, Malawi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA box -->
+        <div class="contact-cta fade-up">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3>Support the Campaign</h3>
+          <p>Emmanuel's campaign is powered by the trust and support of fellow students. If you believe in fair representation, constitutional governance, and a stronger General Assembly, stand with Emmanuel Victor Mulowa for Speaker.</p>
+          <a href="tel:+265985307474" class="btn-green">
+            <i class="fas fa-phone-alt"></i> Call or WhatsApp
+          </a>
+          <div class="contact-notice">
+            <i class="fas fa-info-circle"></i>
+            Voting takes place at the Bunda Students'. Every vote shapes the future of student governance at LUANAR.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        Emmanuel <span>Victor Mulowa</span>
+      </div>
+      <div class="footer-tagline">Candidate for Speaker — Bunda Students' Union </div>
+      <div class="footer-copy">© 2026 Emmanuel Victor Mulowa Campaign &nbsp;·&nbsp; LUANAR Bunda Campus &nbsp;·&nbsp; All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    /* ----- Sticky navbar ----- */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* ----- Mobile menu toggle ----- */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('active');
+    }
+
+    /* ----- Fade-up on scroll (IntersectionObserver) ----- */
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          // Stagger siblings within same parent
+          const siblings = entry.target.parentElement.querySelectorAll('.fade-up');
+          let delay = 0;
+          siblings.forEach((sib, idx) => {
+            if (sib === entry.target) delay = idx * 80;
+          });
+          setTimeout(() => entry.target.classList.add('visible'), delay);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    fadeEls.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
